@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas Pengulangan Angka</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        input, button {
+            padding: 8px;
+            margin-top: 10px;
+        }
+        .hasil {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Form Pengulangan Angka</h2>
+
+    <label>Masukkan Angka:</label><br>
+    <input type="number" id="angka">
+    <br>
+    <button onclick="proses()">Proses</button>
+
+    <div class="hasil" id="hasil"></div>
+
+    <script>
+        function proses() {
+            let angka = document.getElementById("angka").value;
+            let hasil = "";
+
+            for (let i = 1; i <= angka; i++) {
+                if (i % 15 === 0) {
+                    hasil += "WEB<br>";
+                } else if (i % 3 === 0) {
+                    hasil += "TI<br>";
+                } else if (i % 5 === 0) {
+                    hasil += "Unindra<br>";
+                } else {
+                    hasil += i + "<br>";
+                }
+            }
+
+            document.getElementById("hasil").innerHTML = hasil;
+        }
+    </script>
+
+</body>
+</html>
